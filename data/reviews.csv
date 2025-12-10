@@ -1,0 +1,21 @@
+review_id,user_id,product_id,rating,review_date,verified,title
+R0001,U0009,P0009,3,2025-05-26,True,Excellent quality
+R0002,U0002,P0017,2,2025-04-18,True,Could be better
+R0003,U0011,P0015,5,2025-06-20,True,Works as expected
+R0004,U0014,P0012,5,2024-12-29,True,Works as expected
+R0005,U0014,P0006,4,2025-07-02,True,Disappointed
+R0006,U0013,P0019,1,2025-07-26,True,Solid choice
+R0007,U0010,P0001,1,2025-05-07,True,Excellent quality
+R0008,U0010,P0005,3,2025-03-12,True,Works as expected
+R0009,U0008,P0001,4,2025-03-20,True,Excellent quality
+R0010,U0014,P0017,5,2025-04-18,True,Great value
+R0011,U0005,P0018,3,2025-10-05,True,Excellent quality
+R0012,U0003,P0006,2,2025-04-28,True,Good for the price
+R0013,U0017,P0020,2,2025-03-28,True,Could be better
+R0014,U0003,P0009,1,2025-10-15,True,Great value
+R0015,U0004,P0002,2,2025-04-12,True,Disappointed
+R0016,U0007,P0012,1,2025-05-07,True,Works as expected
+R0017,U0007,P0002,2,2025-07-05,True,Good for the price
+R0018,U0007,P0009,1,2025-05-29,True,Highly recommend
+R0019,U0020,P0018,2,2025-03-18,True,Disappointed
+R0020,U0010,P0007,2,2025-11-12,True,Excellent quality

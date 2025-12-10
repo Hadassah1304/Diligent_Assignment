@@ -1,0 +1,150 @@
+user_id   name                  email                           signup_date   country   segment     
+--------  --------------------  ------------------------------  ------------  --------  ------------
+U0001     Taylor Smith          taylor.smith1@buyer.net         2024-12-25    DE        returning   
+
+U0002     Taylor Thompson       taylor.thompson2@example.com    2024-01-06    IN        new         
+
+U0003     Alex Lee              alex.lee3@shopmail.com          2025-01-06    JP        new         
+
+U0004     Finley Davis          finley.davis4@mailinator.com    2025-01-19    BR        vip         
+
+U0005     Alex Martinez         alex.martinez5@mailinator.com   2024-09-18    FR        returning   
+
+U0006     Riley Taylor          riley.taylor6@example.com       2025-05-30    IN        new         
+
+U0007     Avery Anderson        avery.anderson7@buyer.net       2025-07-19    BR        new         
+
+U0008     Rowan Lee             rowan.lee8@buyer.net            2023-11-28    ZA        vip         
+
+U0009     Parker Davis          parker.davis9@example.com       2025-07-17    DE        vip         
+
+U0010     Jordan Miller         jordan.miller10@example.com     2024-08-08    FR        wholesale   
+
+U0011     Avery Martinez        avery.martinez11@buyer.net      2024-09-03    DE        vip         
+
+U0012     Jordan Allen          jordan.allen12@shopmail.com     2024-03-04    DE        returning   
+
+U0013     Skyler Thomas         skyler.thomas13@buyer.net       2023-11-16    JP        returning   
+
+U0014     Reese Johnson         reese.johnson14@shopmail.com    2025-07-31    AU        wholesale   
+
+U0015     Drew Lee              drew.lee15@shopmail.com         2024-01-30    AU        returning   
+
+U0016     Emerson Thomas        emerson.thomas16@mailinator.co  2025-04-08    FR        returning   
+                                m                                                                   
+
+U0017     Jamie Thompson        jamie.thompson17@buyer.net      2023-07-30    ZA        wholesale   
+
+U0018     Parker Thomas         parker.thomas18@buyer.net       2025-01-20    GB        wholesale   
+
+U0019     Jordan Johnson        jordan.johnson19@example.com    2025-03-29    GB        wholesale   
+
+U0020     Cameron Lee           cameron.lee20@mailinator.com    2024-08-07    ZA        wholesale   
+product_id  name                       category         subcategory      price     cost      brand         in_stock
+----------  -------------------------  ---------------  ---------------  --------  --------  ------------  --------
+P0001       Acme Action Figures 796    Toys             Action Figures   388.66    289.28    Acme          True    
+
+P0002       Soylent Action Figures 54  Toys             Action Figures   309.29    165.8     Soylent       True    
+            5                                                                                                      
+
+P0003       Soylent Fitness 612        Sports           Fitness          381.9     286.56    Soylent       True    
+
+P0004       Wonka Puzzles 723          Toys             Puzzles          349.24    181.39    Wonka         True    
+
+P0005       Wonka Decor 100            Home             Decor            306.9     188.97    Wonka         False   
+
+P0006       Soylent Fitness 345        Sports           Fitness          51.85     28.27     Soylent       True    
+
+P0007       Stark Furniture 935        Home             Furniture        379.2     164.67    Stark         True    
+
+P0008       Wonka Puzzles 269          Toys             Puzzles          58.33     34.42     Wonka         False   
+
+P0009       Wonka STEM 873             Toys             STEM             173.87    84.28     Wonka         True    
+
+P0010       Stark Makeup 629           Beauty           Makeup           398.1     262.73    Stark         False   
+
+P0011       Wayne Phones 667           Electronics      Phones           96.08     51.43     Wayne         True    
+
+P0012       Acme Puzzles 334           Toys             Puzzles          10.82     7.39      Acme          True    
+
+P0013       Stark Laptops 319          Electronics      Laptops          35.78     17.72     Stark         True    
+
+P0014       Vehement STEM 294          Toys             STEM             193.29    137.98    Vehement      True    
+
+P0015       Stark Accessories 984      Electronics      Accessories      176.97    100.77    Stark         True    
+
+P0016       Globex Phones 354          Electronics      Phones           165.83    88.84     Globex        True    
+
+P0017       Soylent Furniture 573      Home             Furniture        183.86    104.57    Soylent       True    
+
+P0018       Globex Laptops 151         Electronics      Laptops          324.74    241.08    Globex        True    
+
+P0019       Umbrella Phones 985        Electronics      Phones           73.19     43.49     Umbrella      False   
+
+P0020       Soylent Phones 902         Electronics      Phones           156.56    124.33    Soylent       False   
+order_id    user_id   order_date    status        payment_method   total     
+----------  --------  ------------  ------------  ---------------  ----------
+O0001       U0010     2025-08-24    cancelled     google_pay       552.42    
+O0002       U0007     2025-11-26    cancelled     bank_transfer    927.87    
+O0003       U0002     2025-07-14    delivered     bank_transfer    367.72    
+O0004       U0017     2025-11-20    paid          card             148.73    
+O0005       U0013     2025-11-10    cancelled     paypal           73.19     
+O0006       U0014     2025-06-25    cancelled     bank_transfer    496.42    
+O0007       U0007     2025-06-22    shipped       paypal           660.71    
+O0008       U0010     2025-08-15    shipped       card             1554.64   
+O0009       U0003     2025-07-26    paid          bank_transfer    312.97    
+O0010       U0003     2025-10-09    shipped       apple_pay        186.66    
+O0011       U0020     2025-06-26    cancelled     card             974.22    
+O0012       U0005     2025-10-04    pending       card             584.53    
+O0013       U0010     2025-07-09    paid          apple_pay        966.96    
+O0014       U0009     2025-11-27    pending       google_pay       173.87    
+O0015       U0011     2025-11-07    shipped       paypal           707.88    
+O0016       U0004     2025-11-21    paid          bank_transfer    881.48    
+O0017       U0014     2025-11-08    pending       apple_pay        9.74      
+O0018       U0007     2025-06-19    paid          card             41.12     
+O0019       U0008     2025-10-30    paid          google_pay       699.59    
+O0020       U0014     2025-06-22    paid          apple_pay        44.07     
+order_item_i  order_id    product_id  quantity    unit_price    discount  
+------------  ----------  ----------  ----------  ------------  ----------
+OI0001        O0001       P0005       2           306.9         0.1       
+OI0002        O0002       P0002       3           309.29        0.0       
+OI0003        O0003       P0017       2           183.86        0.0       
+OI0004        O0004       P0020       1           156.56        0.05      
+OI0005        O0005       P0019       1           73.19         0.0       
+OI0006        O0006       P0017       3           183.86        0.1       
+OI0007        O0007       P0009       4           173.87        0.05      
+OI0008        O0008       P0001       4           388.66        0.0       
+OI0009        O0009       P0009       2           173.87        0.1       
+OI0010        O0010       P0006       4           51.85         0.1       
+OI0011        O0011       P0018       3           324.74        0.0       
+OI0012        O0012       P0018       2           324.74        0.1       
+OI0013        O0013       P0007       3           379.2         0.15      
+OI0014        O0014       P0009       1           173.87        0.0       
+OI0015        O0015       P0015       4           176.97        0.0       
+OI0016        O0016       P0002       3           309.29        0.05      
+OI0017        O0017       P0012       1           10.82         0.1       
+OI0018        O0018       P0012       4           10.82         0.05      
+OI0019        O0019       P0001       2           388.66        0.1       
+OI0020        O0020       P0006       1           51.85         0.15      
+review_id   user_id   product_id  rating    review_date   verified    title               
+----------  --------  ----------  --------  ------------  ----------  --------------------
+R0001       U0002     P0016       2         2025-08-30    False       Highly recommend    
+R0002       U0010     P0008       2         2025-11-28    True        Disappointed        
+R0003       U0011     P0009       1         2025-07-21    False       Solid choice        
+R0004       U0013     P0018       3         2025-11-26    True        Not worth it        
+R0005       U0006     P0019       3         2025-11-21    True        Good for the price  
+R0006       U0014     P0012       3         2025-05-01    True        Disappointed        
+R0007       U0019     P0007       3         2025-11-18    False       Great value         
+R0008       U0017     P0018       2         2025-06-07    False       Works as expected   
+R0009       U0011     P0020       3         2025-01-05    True        Not worth it        
+R0010       U0017     P0010       4         2025-06-26    False       Not worth it        
+R0011       U0018     P0005       2         2025-05-09    False       Could be better     
+R0012       U0020     P0019       3         2025-05-17    True        Not worth it        
+R0013       U0010     P0007       4         2025-02-17    False       Five stars          
+R0014       U0015     P0015       2         2025-03-24    False       Could be better     
+R0015       U0003     P0010       5         2025-01-05    False       Works as expected   
+R0016       U0008     P0010       2         2025-08-31    True        Great value         
+R0017       U0002     P0008       4         2025-02-01    True        Five stars          
+R0018       U0014     P0019       2         2024-12-19    False       Five stars          
+R0019       U0013     P0008       2         2025-01-09    True        Works as expected   
+R0020       U0014     P0008       2         2024-12-19    False       Great value         
